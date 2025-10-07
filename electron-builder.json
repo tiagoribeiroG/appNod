@@ -1,0 +1,5 @@
+{
+  "appId": "com.example.filemanagerpro",
+  "productName": "File Manager Pro",
+  "files": ["dist/**", "electron/**"]
+}

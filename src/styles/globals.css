@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+}
+
+.bg-dark-bg { background-color: #1E1E1E; }
+.bg-dark-surface { background-color: #252526; }
+.text-dark-text-primary { color: #FFFFFF; }
+.text-dark-text-secondary { color: #CCCCCC; }
